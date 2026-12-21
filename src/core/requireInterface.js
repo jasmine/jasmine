@@ -511,6 +511,17 @@ getJasmineRequireObj().interface = function(jasmine, env) {
    * @function
    * @param {String} name - The name of the strategy (i.e. what you call from `and`)
    * @param {Function} factory - Factory function that returns the plan to be executed.
+   * @example
+   * jasmine.addSpyStrategy('frobnicate', function(value) {
+   *   return function() {
+   *     this.foo = value;
+   *   };
+   * });
+   *
+   * const obj = { method() {} };
+   * spyOn(obj, 'method').and.frobnicate(17);
+   * obj.method();
+   * expect(obj.foo).toEqual(17);
    */
   jasmine.addSpyStrategy = function(name, factory) {
     return env.addSpyStrategy(name, factory);
