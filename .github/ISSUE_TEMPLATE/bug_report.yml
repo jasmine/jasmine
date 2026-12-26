@@ -26,14 +26,14 @@ body:
         
         **Working steps to reproduce are required for all bug reports.** Please help us help you by creating complete but minimal instructions for reproducing the bug.
         
-        The steps to reproduce could be:
+        The steps to reproduce should be one of:
         
         * A code snippet that reproduces the problem when run by itself in a newly generated empty `jasmine` or `jasmine-browser-runner` project, or in the standalone distribution.
         * A set of steps that reproduce the problem when followed exactly as they're written in an empty directory.
-        * A link to a Git repository or zip/tar file containing a [minimal, reproducible example](https://stackoverflow.com/help/minimal-reproducible-example). This option is required for all bugs that can only be reproduced with third-party libraries, including Angular and Karma.
-
-        Please **test your steps** by starting with an empty directory and following them exactly as they're written. Bug reports with steps to reproduce that are unclear, don't work, or include an unreasonable amount of extraneous code will likely be closed.
+        * A link to a Git repository or zip/tar file containing a [minimal, reproducible example](https://stackoverflow.com/help/minimal-reproducible-example). This option is required unless you can show how to reproduce the bug without third-party libraries.
         
+        Please **test your steps** by starting with an empty directory and following them exactly as they're written. Bug reports that can't be reproduced by following the provided steps will be closed.
+
   - type: textarea
     id: steps-to-reproduce
     attributes:
