@@ -135,7 +135,7 @@ getJasmineRequireObj().Suite = function(j$, private$) {
        * @property {String} fullName - The full description including all ancestors of this suite.
        * @property {String|null} parentSuiteId - The ID of the suite containing this suite, or null if this is not in another describe().
        * @property {String} filename - The name of the file the suite was defined in.
-       * Note: The value may be incorrect if zone.js is installed or
+       * Note: The value may be incorrect if
        * `describe`/`fdescribe`/`xdescribe` have been replaced with versions that
        * don't maintain the same call stack height as the originals. You can fix
        * that by setting {@link Configuration#extraDescribeStackFrames}.
@@ -152,7 +152,7 @@ getJasmineRequireObj().Suite = function(j$, private$) {
        * @property {String} fullName - The full description including all ancestors of this suite.
        * @property {String|null} parentSuiteId - The ID of the suite containing this suite, or null if this is not in another describe().
        * @property {String} filename - The name of the file the suite was defined in.
-       * Note: The value may be incorrect if zone.js is installed or
+       * Note: The value may be incorrect if
        * `describe`/`fdescribe`/`xdescribe` have been replaced with versions that
        * don't maintain the same call stack height as the originals. You can fix
        * that by setting {@link Configuration#extraDescribeStackFrames}.
@@ -366,7 +366,7 @@ getJasmineRequireObj().Suite = function(j$, private$) {
 
       /**
        * The name of the file the suite was defined in.
-       * Note: The value may be incorrect if zone.js is installed or
+       * Note: The value may be incorrect if
        * `describe`/`fdescribe`/`xdescribe` have been replaced with versions
        * that don't maintain the same call stack height as the originals. You
        * can fix that by setting {@link Configuration#extraItStackFrames}.

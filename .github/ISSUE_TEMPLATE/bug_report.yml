@@ -31,8 +31,10 @@ body:
         * A code snippet that reproduces the problem when run by itself in a newly generated empty `jasmine` or `jasmine-browser-runner` project, or in the standalone distribution.
         * A set of steps that reproduce the problem when followed exactly as they're written in an empty directory.
         * A link to a Git repository or zip/tar file containing a [minimal, reproducible example](https://stackoverflow.com/help/minimal-reproducible-example). This option is required unless you can show how to reproduce the bug without third-party libraries.
-        
+
         Please **test your steps** by starting with an empty directory and following them exactly as they're written. Bug reports that can't be reproduced by following the provided steps will be closed.
+
+        Angular, Zone.js, and Karma are not supported. If you're using those packages, please show how to reproduce the bug without them.
 
   - type: textarea
     id: steps-to-reproduce

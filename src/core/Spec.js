@@ -140,7 +140,7 @@ getJasmineRequireObj().Spec = function(j$, private$) {
        * @property {String} fullName - The full description including all ancestors of this spec.
        * @property {String|null} parentSuiteId - The ID of the suite containing this spec, or null if this spec is not in a describe().
        * @property {String} filename - The name of the file the spec was defined in.
-       * Note: The value may be incorrect if zone.js is installed or
+       * Note: The value may be incorrect if
        * `it`/`fit`/`xit` have been replaced with versions that don't maintain the
        *  same call stack height as the originals. You can fix that by setting
        *  {@link Configuration#extraItStackFrames}.
@@ -157,7 +157,7 @@ getJasmineRequireObj().Spec = function(j$, private$) {
        * @property {String} fullName - The full description including all ancestors of this spec.
        * @property {String|null} parentSuiteId - The ID of the suite containing this spec, or null if this spec is not in a describe().
        * @property {String} filename - The name of the file the spec was defined in.
-       * Note: The value may be incorrect if zone.js is installed or
+       * Note: The value may be incorrect if
        * `it`/`fit`/`xit` have been replaced with versions that don't maintain the
        *  same call stack height as the originals. You can fix that by setting
        *  {@link Configuration#extraItStackFrames}.
@@ -370,7 +370,7 @@ getJasmineRequireObj().Spec = function(j$, private$) {
 
           /**
            * The name of the file the spec was defined in.
-           * Note: The value may be incorrect if zone.js is installed or
+           * Note: The value may be incorrect if
            * `it`/`fit`/`xit` have been replaced with versions that don't maintain the
            * same call stack height as the originals. You can fix that by setting
            * {@link Configuration#extraItStackFrames}.
