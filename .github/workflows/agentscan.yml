@@ -28,7 +28,8 @@ jobs:
         with:
           cache-path: ".agentscan-cache"
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          auto-close: false
+          auto-close: true
+          auto-close-classifications: automation
           scan-issues: true
           label-automation: "bot: automated account"
           label-community-flagged: "bot: community flagged"
