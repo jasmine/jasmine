@@ -30,7 +30,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           auto-close: false
           scan-issues: true
-          label-automation: "spam: automated account"
-          label-community-flagged: "spam: community flagged"
-          label-mixed: "spam: mixed signals"
+          label-automation: "bot: automated account"
+          label-community-flagged: "bot: community flagged"
+          label-mixed: "bot: mixed signals"
           trusted-author-associations: "member,owner,collaborator"
